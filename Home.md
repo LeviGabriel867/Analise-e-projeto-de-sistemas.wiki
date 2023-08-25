@@ -1,1 +1,6 @@
-Welcome to the Analise-e-projeto-de-sistemas wiki!
+Participantes:
+Levi Gabriel Araújo Rodrigues
+Sávio Sodré Rosa
+Aurea Taissa Sa Lima
+Lucas Freitas de Morais
+Montoya Cordeiro Martins
