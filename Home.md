@@ -1,1 +1,1 @@
-### Sistema de banco de ideias para TCC de alunos.
+### Hub de projetos
