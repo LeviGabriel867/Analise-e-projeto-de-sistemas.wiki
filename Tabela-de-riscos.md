@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Tabela de Riscos</title>
+   
 </head>
 <body>
     <h1>Riscos do Projeto</h1>
