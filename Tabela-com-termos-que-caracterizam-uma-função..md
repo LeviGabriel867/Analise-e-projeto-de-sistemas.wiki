@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Tabela de Funções do Projeto</title>
+  
 </head>
 <body>
     <h1>Funções do Projeto</h1>
