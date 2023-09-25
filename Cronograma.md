@@ -23,6 +23,18 @@
                 <td>Início da fase de concepção</td>
              </tr>
         </tbody>
+             <tr style="background-color: #f2f2f2;">
+                <td>29/09/2023</td>
+                <td>2</td>
+                <td>Primeira entrega do projeto</td>
+             </tr>
+        </tbody>
+             <tr style="background-color: #f2f2f2;">
+                <td>A definir</td>
+                <td>3</td>
+                <td>Entrega final do projeto</td>
+             </tr>
+        </tbody>
     </table>
 </body>
 </html>
