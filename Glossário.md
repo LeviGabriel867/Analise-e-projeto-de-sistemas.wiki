@@ -14,23 +14,35 @@
             </tr>
         </thead>
         <tbody>
-            <!-- Riscos Técnicos -->
+            <!-- Approved -->
             <tr>
-                <td>Riscos Técnicos</td>
-                <td>Problemas de integração com APIs externas</td>
-                <td>Atrasos no desenvolvimento</td>
+                <td>Approved</td>
+                <td>O candidato foi aprovado no projeto</td>
+                <td>0 ou 1</td>
             </tr>
-            <!-- Riscos de Negócios -->
+            <!-- Disapproved -->
             <tr>
-                <td>Riscos de Negócios</td>
-                <td>Redução de financiamento de organizações parceiras</td>
-                <td>Impacto na capacidade de expansão</td>
+                <td>Disapproved</td>
+                <td>O candidato foi reprovado no projeto</td>
+                <td>0 ou 1</td>
             </tr>
-            <!-- Riscos do Projeto -->
+            <!-- Open -->
             <tr>
-                <td>Riscos do Projeto</td>
-                <td>Mudanças nos requisitos do cliente</td>
-                <td>Aumento dos custos e atrasos</td>
+                <td>Open</td>
+                <td>Projeto aceita Candidatos</td>
+                <td>0 ou 1</td>
+            </tr>
+            <!-- Closed -->
+            <tr>
+                <td>Closed</td>
+                <td>Projeto não aceita Candidatos</td>
+                <td>0 ou 1</td>
+            </tr>
+            <!-- Finished -->
+            <tr>
+                <td>Finished</td>
+                <td>Projeto acabou</td>
+                <td>0 ou 1</td>
             </tr>
         </tbody>
     </table>
