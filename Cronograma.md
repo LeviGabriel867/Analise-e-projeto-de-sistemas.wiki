@@ -1,4 +1,4 @@
-# Cronograma do projeto
+
 
 <!DOCTYPE html>
 <html>
@@ -7,7 +7,7 @@
     
 </head>
 <body>
-    <h1 style="color: #007BFF;">Casos de Uso do Projeto</h1>
+    <h1 style="color: #007BFF;">Cronograma do projeto</h1>
     <table style="border-collapse: collapse; width: 100%;">
         <thead>
             <tr style="background-color: #007BFF; color: white;">
