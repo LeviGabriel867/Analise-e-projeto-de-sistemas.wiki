@@ -5,15 +5,12 @@
    
 </head>
 <body>
-    <h1>Riscos do Projeto</h1>
     <table border="1">
         <thead>
             <tr>
-                <th>Categoria</th>
+                <th>Termo</th>
                 <th>Descrição</th>
-                <th>Impacto</th>
-                <th>Probabilidade</th>
-                <th>Estratégia de Mitigação</th>
+                <th>Valores Válidos</th>
             </tr>
         </thead>
         <tbody>
