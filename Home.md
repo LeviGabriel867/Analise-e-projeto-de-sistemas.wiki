@@ -3,8 +3,6 @@ A plataforma é voltada para facilitar a interação e a participação de usuá
 
 ## Envolvidos
 
-## Glossário
-
 ## Casos de Uso Principais
 
 ## Lista de Riscos
