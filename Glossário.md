@@ -1,4 +1,4 @@
-# Glossário
+# Glossário do projeto
 <!DOCTYPE html>
 <html>
 <head>
