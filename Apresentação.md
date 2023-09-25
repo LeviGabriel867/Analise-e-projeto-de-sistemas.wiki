@@ -5,4 +5,4 @@
 4. **Lucas Freitas de Morais - 538471**
 5. **Montoya Cordeiro Martins - 496842**
 # Tema
-### Hub de projetos
+### Plataforma para participação voluntária em projetos.
