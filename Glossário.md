@@ -30,4 +30,3 @@ Aqui estão algumas palavras fictícias que podem ser usadas em interações no 
 
 - **TecnoPartners:** Empresas que contratam profissionais de TI para projetos no Techverse.
 
-Lembre-se de que essas palavras são fictícias e podem ser usadas para dar um toque único às interações no seu hub de integração entre contratantes e profissionais de TI.
