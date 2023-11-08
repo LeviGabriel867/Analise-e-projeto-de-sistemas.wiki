@@ -19,7 +19,7 @@
 - Dados informados são inválidos
   - Sistema exibe uma mensagem de erro e pede que o Profissional de TI corrija os campos inválidos
 
----
+
 
 ## Criação de Projeto - CDU002
 
@@ -42,7 +42,7 @@
 - Dados informados são inválidos
   - Sistema exibe uma mensagem de erro e pede que o Contratante corrija os campos inválidos
 
----
+
 
 ## Solicitação de Participação em Projeto - CDU003
 
@@ -65,7 +65,7 @@
 - Contratante recusa a solicitação
   - O sistema notifica o Profissional de TI sobre a recusa
 
----
+
 
 ## Avaliação de Profissional - CDU004
 
@@ -89,6 +89,7 @@
   - O sistema permite que a avaliação seja opcional
 
 
+---
 
 
 ### Caso de Uso Informal 1: Cadastro de Profissional
