@@ -103,7 +103,8 @@
 - O sistema verifica a validade dos dados informados.
 - O sistema cria a conta para o profissional de TI.
 
----
+
+
 
 ### Caso de Uso Informal 2: Criação de Projeto
 
@@ -117,7 +118,8 @@
 - O sistema verifica a validade dos dados informados.
 - O sistema cria o projeto na plataforma.
 
----
+
+
 
 ### Caso de Uso Informal 3: Solicitação de Participação em Projeto
 
@@ -131,7 +133,8 @@
 - Ele envia uma solicitação de participação no projeto.
 - O contratante recebe a solicitação e pode aceitá-la ou recusá-la.
 
----
+
+
 
 ### Caso de Uso Informal 4: Avaliação de Profissional
 
