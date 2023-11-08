@@ -174,7 +174,7 @@
 - Dados informados são inválidos
   - Sistema exibe uma mensagem de erro e pede que o Profissional de TI corrija os campos inválidos.
 
----
+
 
 ### Caso de Uso Completo 2: Criação de Projeto - CDU010
 
@@ -197,7 +197,7 @@
 - Dados informados são inválidos
   - Sistema exibe uma mensagem de erro e pede que o Contratante corrija os campos inválidos.
 
----
+
 
 ### Caso de Uso Completo 3: Solicitação de Participação em Projeto - CDU012
 
@@ -220,7 +220,7 @@
 - Contratante recusa a solicitação
   - O sistema notifica o Profissional de TI sobre a recusa.
 
----
+
 
 ### Caso de Uso Completo 4: Avaliação de Profissional - CDU014
 
@@ -243,6 +243,6 @@
 - Contratante não fornece avaliação ou feedback
   - O sistema permite que a avaliação seja opcional.
 
-
+---
 
 
