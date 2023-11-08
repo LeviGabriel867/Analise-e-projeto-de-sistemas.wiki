@@ -18,7 +18,7 @@
 
 # 5. Montoya Cordeiro Martins - 496842<br>
     **Gerente de Projeto (Project Manager)**<br>
-      Responsável por planejar, coordenar e supervisionar o projeto, garantindo que seja entregue dentro do prazo e do orçamento estabelecidos.
+      Responsável por planejar, coordenar e supervisionar o projeto.
 
 #   Tema
 ** Plataforma para participação voluntária em projetos.
