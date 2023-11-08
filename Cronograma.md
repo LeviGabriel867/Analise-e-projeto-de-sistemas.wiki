@@ -31,5 +31,4 @@
 ## Monitoramento e Manutenção (16/05/2023 em diante)
 - Monitorar o desempenho e a segurança do sistema.
 - Realizar manutenções corretivas e preventivas conforme necessário.
-
-Lembre-se de que essas datas são estimativas e podem variar com base na complexidade do projeto, recursos disponíveis e imprevistos. Certifique-se de ajustar o cronograma conforme necessário durante o desenvolvimento. 🗓️
+🗓️
