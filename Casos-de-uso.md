@@ -48,7 +48,7 @@
 
 ---
 
-# Casos de uso informal
+# Casos de uso informal 🎮
 ## Caso de Uso Informal 1: Cadastro de Profissional
 
 **Objetivo:** Permitir que profissionais de TI se cadastrem na plataforma.
@@ -107,7 +107,7 @@
 
 ---
 
-# Casos de uso completo
+# Casos de uso completo 📊
 
 ## Caso de Uso Completo 1: Cadastro de Profissional - CDU008
 
