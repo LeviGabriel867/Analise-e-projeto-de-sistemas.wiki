@@ -16,7 +16,7 @@
    **Desenvolvedor back-end**<br>
      Trabalhará com servidores, bancos de dados e lógica de aplicação.<br>
 
-#5. Montoya Cordeiro Martins - 496842<br>
+# 5. Montoya Cordeiro Martins - 496842<br>
     **Gerente de Projeto (Project Manager)**<br>
       Responsável por planejar, coordenar e supervisionar o projeto, garantindo que seja entregue dentro do prazo e do orçamento estabelecidos.
 
