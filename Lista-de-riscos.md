@@ -26,6 +26,8 @@ O hub de integração entre contratantes e profissionais de TI apresenta um pote
 
 O desenvolvimento e a manutenção de sistemas de TI estão sujeitos a diversos riscos técnicos que podem afetar a qualidade, segurança e eficiência das soluções. É essencial identificar e mitigar esses riscos para garantir o sucesso dos projetos.
 
+---
+
 ## Principais Riscos Técnicos
 
 1. **Falhas de Segurança**: Vulnerabilidades de software, configurações inadequadas e ataques cibernéticos podem comprometer a segurança dos sistemas. Isso pode resultar em vazamento de dados, interrupção de serviços e danos à reputação.
@@ -47,5 +49,34 @@ O desenvolvimento e a manutenção de sistemas de TI estão sujeitos a diversos 
 4. **Avaliação Contínua de Tecnologias**: Manter-se atualizado sobre as tendências tecnológicas e avaliar periodicamente se as escolhas atuais ainda são adequadas.
 
 Lembre-se de que cada projeto pode ter riscos específicos, portanto, é importante adaptar essas medidas às necessidades e características do sistema em questão. 🛠️
+
+---
+
+# Gerenciamento de Riscos de Negócio
+
+O hub de integração entre contratantes e profissionais de TI envolve diversos riscos de negócio que podem afetar a rentabilidade, sustentabilidade e reputação da plataforma. É fundamental identificar e gerenciar esses riscos para garantir o sucesso do empreendimento.
+
+## Principais Riscos de Negócio
+
+1. **Concorrência**: O hub pode enfrentar a concorrência de outras plataformas similares ou alternativas que oferecem serviços de integração de TI. Isso pode reduzir a demanda e a fidelidade dos usuários.
+
+2. **Regulação**: O hub pode estar sujeito a regulamentações legais e tributárias que afetam o seu modelo de negócio. Isso pode gerar custos adicionais e restrições operacionais.
+
+3. **Reputação**: O hub pode sofrer danos à sua reputação se houver insatisfação dos usuários, reclamações, denúncias ou processos judiciais. Isso pode afetar a confiança e a credibilidade da plataforma.
+
+4. **Inovação**: O hub pode ficar obsoleto se não acompanhar as mudanças e tendências do mercado de TI. Isso pode diminuir a atratividade e a competitividade da plataforma.
+
+## Medidas de Mitigação de Negócio
+
+1. **Análise de Mercado**: Realizar uma análise constante do mercado para identificar as necessidades, preferências e expectativas dos usuários, bem como as estratégias e diferenciais dos concorrentes.
+
+2. **Conformidade Legal**: Buscar assessoria jurídica e contábil para garantir que o hub esteja em conformidade com as normas e obrigações legais e tributárias vigentes.
+
+3. **Atendimento ao Cliente**: Oferecer um atendimento de qualidade aos usuários, buscando resolver problemas, esclarecer dúvidas e receber feedbacks.
+
+4. **Pesquisa e Desenvolvimento**: Investir em pesquisa e desenvolvimento para aprimorar as funcionalidades, a usabilidade e a segurança da plataforma, bem como incorporar novas tecnologias e soluções.
+
+Lembre-se de que cada negócio pode ter riscos específicos, portanto, é importante adaptar essas medidas às características e objetivos do hub. 🚀
+
 
 
