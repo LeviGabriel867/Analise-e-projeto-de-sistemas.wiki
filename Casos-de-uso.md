@@ -1,4 +1,4 @@
-# Casos de Uso Resumidos.
+# Casos de Uso Resumidos
 
 ## Login - CDU002
 
