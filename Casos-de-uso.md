@@ -1,4 +1,4 @@
-# Casos de uso resumidos
+# Casos de uso resumidos 🧩
 ## Cadastro de Profissional - CDU001
 
 **Pré-requisito:** Ter uma conta no sistema
