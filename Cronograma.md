@@ -1,4 +1,4 @@
-# Cronograma do Projeto
+# Cronograma do Projeto 🗓️
 
 ## Definição do Escopo e Objetivos (05/03/2023 - 06/03/2023)
 - Realizar reuniões com as partes interessadas para entender os requisitos e expectativas.
@@ -31,4 +31,4 @@
 ## Monitoramento e Manutenção (16/05/2023 em diante)
 - Monitorar o desempenho e a segurança do sistema.
 - Realizar manutenções corretivas e preventivas conforme necessário.
-🗓️
+
