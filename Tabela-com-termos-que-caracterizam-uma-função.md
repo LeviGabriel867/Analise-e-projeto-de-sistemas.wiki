@@ -36,5 +36,5 @@
 12. **Análise de Desempenho**
     - A avaliação do progresso e impacto dos voluntários em projetos, geralmente usada para melhorar a qualidade das futuras colaborações.
 
-Lembre-se de personalizar esse glossário com os termos específicos do seu projeto! 🚀
+
 
