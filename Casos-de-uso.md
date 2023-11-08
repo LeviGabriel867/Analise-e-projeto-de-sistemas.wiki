@@ -23,7 +23,7 @@
 
 ---
 
-## Criação de Projeto - CDU010
+## Criação de Projeto - CDU002
 
 **Pré-requisito:** Estar logado no sistema
 
