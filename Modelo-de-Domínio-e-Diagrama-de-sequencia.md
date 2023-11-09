@@ -71,7 +71,15 @@
 
 ![cd 001](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/49068d93-61ca-41d9-91f5-b2181a1163ba)
 
-### Diagrama _cdu002)
+### Diagrama criacao_de_projeto_cdu002
+
+![cd 002](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/2378d9f2-43fb-480e-9c80-48ad43824dae)
+
+### Diagrama solicitacao_de_participacao_de_projeto_cdu003
+
+![CD 003](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/1811a818-f30a-4a73-b3e7-9f4bd6ab619b)
+
+
 
 
 
