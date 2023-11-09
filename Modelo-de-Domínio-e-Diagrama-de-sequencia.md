@@ -1,6 +1,6 @@
 **Representação textual da estrutura essencial do sistema**
 
-## Modelo de Domínio
+C
 
 ### Categorias
 
@@ -66,4 +66,12 @@
 - Uma Avaliação é feita por um Usuário para cada Projeto.
 
 ---
+
+## Diagrama de sequencia
+
+### Diagrama
+
+
+
+
 
