@@ -11,13 +11,11 @@ Esta plataforma tem como objetivo conectar contratantes do ramo de TI a programa
 1. **Usuários:**
    - Contratantes
    - Programadores
-   - Administradores
 
 2. **Projetos:**
    - Descrição
    - Requisitos
    - Prazo
-   - Orçamento
    - Estado (Em andamento, Concluído, Pendente)
 
 3. **Perfil do Programador:**
@@ -39,10 +37,10 @@ Esta plataforma tem como objetivo conectar contratantes do ramo de TI a programa
 ### Classes de Domínio Candidatas
 
 1. **Usuário:**
-   - Atributos: ID, Nome, Email, Senha, Tipo (Contratante, Programador, Administrador)
+   - Atributos: ID, Nome, Email, Senha, Tipo (Contratante, Programador)
 
 2. **Projeto:**
-   - Atributos: ID, Descrição, Requisitos, Prazo, Orçamento, Estado, Contratante (referência para Usuário), Programador (referência para Usuário, opcional)
+   - Atributos: ID, Descrição, Requisitos, Prazo, Estado, Contratante (referência para Usuário), Programador (referência para Usuário, opcional)
 
 3. **Perfil do Programador:**
    - Atributos: ID, Habilidades técnicas, Experiência, Projetos anteriores, Certificações, Usuário (referência para Usuário)
