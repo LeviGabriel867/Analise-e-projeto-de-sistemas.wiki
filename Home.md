@@ -1,4 +1,5 @@
 # Seja bem-vindo ao Hub de Projetos
+file:///C:/Users/savio/Downloads/oie_eusUJL1XdLJa.png
 **Uma plataforma de interação que visa a integração entre contratantes e programadores que ainda não tiveram a oportunidade de exercer a profissão. Dessa forma, usando a plataforma para contribuir de forma voluntária e ganhar, em troca, a oportunidade de trabalhar no ramo de TI em empresas grandes e, assim, melhorar cada vez mais o seu portfólio.**
 
 # Visão de negócios
