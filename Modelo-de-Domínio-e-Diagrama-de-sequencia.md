@@ -82,7 +82,8 @@
 
 ### Diagrama avaliacao_de_profissional_cdu004
 
-![cdu004](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/3b74676d-e3fa-4465-a779-3889acb5705a)
+![CDU 004](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/df1867fd-726e-47e6-aeb6-197703293651)
+
 
 
 
