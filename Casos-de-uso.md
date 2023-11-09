@@ -94,15 +94,15 @@
 
 ### Caso de Uso Informal 4: Avaliação de Profissional
 
-**Objetivo:** Permitir que contratantes avaliem profissionais que participaram de seus projetos.
+**Objetivo:** Permitir que os profissionais possam acessar as avaliações que já receberam.
 
-**Ator Principal:** Contratante.
+**Ator Principal:** Profissional de TI.
 
 **Descrição:**
-- O contratante acessa a função de avaliação de profissionais.
-- Ele seleciona o projeto no qual o profissional participou.
-- Ele fornece uma avaliação e feedback sobre o profissional.
-- O sistema registra a avaliação.
+- O Profissional de TI acessa a função de avaliação de profissionais.
+- Ele seleciona o projeto no qual já participou.
+- Ele pode ler as avaliações e feedbacks sobre ele.
+
 
 
 ---
@@ -182,22 +182,23 @@
 
 **Pré-requisito:** Estar logado no sistema
 
-**Ator Principal:** Contratante
+**Ator Principal:** Profissional de TI
 
 **Interessados:**
-- Contratante deseja avaliar um profissional que participou de seu projeto
+- O profissional deseja ver suas participações em projetos e analisar todos os feedbacks que já recebeu.
 
-**Garantia de sucesso:** Contratante avalia o profissional
+**Garantia de sucesso:** Profissional lê suas avaliações .
 
 **Fluxo Principal:**
-1. Contratante acessa a funcionalidade de Avaliação de Profissional.
-2. Contratante seleciona o projeto no qual o profissional participou.
-3. Contratante fornece uma avaliação e feedback sobre o profissional.
-4. Sistema registra a avaliação.
+1. Profissional acessa a funcionalidade de Avaliação de Profissional.
+2. Profissional seleciona os projetos no qual já participou.
+3. Profissional acessa suas avaliações e feedbacks sobre o ele.
+
 
 **Fluxo Alternativo:**
 - Contratante não fornece avaliação ou feedback
-  - O sistema permite que a avaliação seja opcional.
+  - O profissional não possui avaliações.
+    - O Sistema não registrou
 
 ---
 
