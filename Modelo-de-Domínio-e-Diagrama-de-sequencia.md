@@ -1,8 +1,4 @@
-# Projeto: Plataforma de Interação para Programadores Iniciantes
-
-## Visão Geral
-
-Esta plataforma tem como objetivo conectar contratantes do ramo de TI a programadores em início de carreira, proporcionando oportunidades de contribuição voluntária em projetos reais. Ao participar e contribuir, os programadores têm a chance de expandir seus portfólios e, potencialmente, serem notados por empresas de tecnologia.
+**Representação textual da estrutura essencial do sistema**
 
 ## Modelo de Domínio
 
