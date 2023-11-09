@@ -1,7 +1,5 @@
 **Representação textual da estrutura essencial do sistema**
 
-C
-
 ### Categorias
 
 1. **Usuários:**
@@ -69,7 +67,10 @@ C
 
 ## Diagrama de sequencia
 
-### Diagrama
+### Diagrama cadastro_profissional_cdu001
+
+![cd 001](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/49068d93-61ca-41d9-91f5-b2181a1163ba)
+
 
 
 
