@@ -39,12 +39,12 @@
 
 **Pré-requisito:** Estar logado no sistema
 
-**Ator principal:** Contratante
+**Ator principal:** Profissional de TI
 
 **Interessados:**
-- Contratante deseja avaliar um profissional que participou de seu projeto
+- Profissional deseja constatar as avaliações que possui
 
-**Garantia de sucesso:** Contratante avalia o profissional
+**Garantia de sucesso:** Profissional consegue constatar
 
 ---
 
