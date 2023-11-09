@@ -1,8 +1,6 @@
 # Seja bem-vindo ao Hub de Projetos
 
-![oie_eusUJL1XdLJa](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/06f392fe-d7ad-4144-a947-67542c9ee660)
-
-
+![logo](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/131823993/91f6c675-d061-40b3-8997-88616289e3e4)
 **Uma plataforma de interação que visa a integração entre contratantes e programadores que ainda não tiveram a oportunidade de exercer a profissão. Dessa forma, usando a plataforma para contribuir de forma voluntária e ganhar, em troca, a oportunidade de trabalhar no ramo de TI em empresas grandes e, assim, melhorar cada vez mais o seu portfólio.**
 
 # Visão de negócios
