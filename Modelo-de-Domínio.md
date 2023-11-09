@@ -69,17 +69,5 @@ Esta plataforma tem como objetivo conectar contratantes do ramo de TI a programa
 - Uma Mensagem é enviada por um Remetente e é destinada a um Destinatário.
 - Uma Avaliação é feita por um Usuário para cada Projeto.
 
-## Contribuindo
-
-Sinta-se à vontade para contribuir para o desenvolvimento deste projeto. Seja através de sugestões, correções de bugs ou novas funcionalidades, sua ajuda é valiosa.
-
-Para começar, siga os passos abaixo:
-
-1. Faça um fork deste repositório.
-2. Clone o fork para sua máquina local.
-3. Crie uma branch para suas alterações.
-4. Faça suas modificações e commit.
-5. Envie um pull request.
-
-Vamos construir juntos uma comunidade que impulsiona o crescimento profissional de programadores iniciantes!
+---
 
