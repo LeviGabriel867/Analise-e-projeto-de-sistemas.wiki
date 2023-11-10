@@ -1,8 +1,8 @@
 # Casos de uso resumidos 🧩
-![Captura de tela 2023-11-10 160641](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/5f69fa40-5180-429b-9eb9-e695895d95b1)
+![Captura de tela 2023-11-10 161916](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/cea1cc3f-f1b7-4b44-838a-2661869d2cac)
 
 ***
-![Captura de tela 2023-11-10 160650](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/3b132b92-f7fd-46dc-91d9-daf505067e20)
+![Captura de tela 2023-11-10 161927](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/43d17bc0-45cc-4f35-bb3b-5f022893637f)
 ***
 ![Captura de tela 2023-11-10 160659](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/eadf9448-0995-4b4e-a83b-3b8f721a48a0)
 ***
@@ -10,7 +10,7 @@
 # Casos de uso informal 🎮
 ![Captura de tela 2023-11-10 160732](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/02cb353f-0da5-4f68-b29a-8053829570a7)
 ***
-![Captura de tela 2023-11-10 160754](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/864c41d1-b674-44d5-925e-ba992bf39b79)
+![Captura de tela 2023-11-10 162053](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/10ab658b-1afb-45e8-ae74-13a4cb31ce97)
 ***
 ![Captura de tela 2023-11-10 160808](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/4f138d30-9770-4eb0-9da0-c746a6545ecc)
 ***
