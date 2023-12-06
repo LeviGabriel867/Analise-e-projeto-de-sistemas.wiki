@@ -1,3 +1,4 @@
+#GRASP
 import java.util.Scanner;
 
 class Projeto {
@@ -66,3 +67,6 @@ public class Main {
         scanner.close();
     }
 }
+![Captura de tela 2023-12-06 192155](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/003c4680-f607-45ee-b912-7fd6f2ce1488)
+![Captura de tela 2023-12-06 192250](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/61491e62-f40e-4af8-b907-1ed684c9b790)
+![Captura de tela 2023-12-06 192304](https://github.com/LeviGabriel867/Analise-e-projeto-de-sistemas/assets/137243224/cf1e8d9b-4239-4797-ac9a-992c6aaac59b)
