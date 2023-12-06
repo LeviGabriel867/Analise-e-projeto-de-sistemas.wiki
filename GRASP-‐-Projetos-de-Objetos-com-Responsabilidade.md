@@ -1,10 +1,10 @@
 import java.util.Scanner;
 
 class Projeto {
-String titulo;
-String descricao;
-String requisitos;
-String prazo;
+    String titulo;
+    String descricao;
+    String requisitos;
+    String prazo;
 
     Projeto(String titulo, String descricao, String requisitos, String prazo) {
         this.titulo = titulo;
